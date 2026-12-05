@@ -5,8 +5,8 @@
   --surface2: #f4f4f5;
   --text: #18181b;
   --muted: #71717a;
-  --accent: #e11d48;
-  --accent-soft: rgba(225, 29, 72, 0.08);
+  --accent: #e5112f;
+  --accent-soft: rgba(229, 17, 47, 0.1);
   --on-accent: #ffffff;
   --gold: #b45309;
   --border: #e4e4e7;
@@ -17,13 +17,13 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0b0b0d; --surface: #141417; --surface2: #1c1c21; --text: #f4f4f5; --muted: #a1a1aa;
-    --accent: #fb7185; --accent-soft: rgba(251, 113, 133, 0.1); --on-accent: #0b0b0d; --gold: #fbbf24;
+    --accent: #ff2b4a; --accent-soft: rgba(255, 43, 74, 0.16); --on-accent: #ffffff; --gold: #fbbf24;
     --border: #27272a; --shadow: none; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0b0b0d; --surface: #141417; --surface2: #1c1c21; --text: #f4f4f5; --muted: #a1a1aa;
-  --accent: #fb7185; --accent-soft: rgba(251, 113, 133, 0.1); --on-accent: #0b0b0d; --gold: #fbbf24;
+  --accent: #ff2b4a; --accent-soft: rgba(255, 43, 74, 0.16); --on-accent: #ffffff; --gold: #fbbf24;
   --border: #27272a; --shadow: none; color-scheme: dark;
 }
 
@@ -211,3 +211,41 @@ footer .disc { margin-top: 8px; max-width: 680px; margin-inline: auto; font-size
 .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.4s ease, transform 0.4s ease; }
 .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+/* Bolder red touches */
+.hero { background: radial-gradient(520px 220px at 50% 0%, var(--accent-soft), transparent 75%); }
+.badge { border: 1px solid var(--accent); }
+.btn { font-weight: 800; box-shadow: 0 6px 18px var(--accent-soft); }
+.stat { border-top: 3px solid var(--accent); }
+.step { border-top: 3px solid var(--border); }
+.step.active { border-top-color: var(--accent); }
+.tag.crimson { border: 1px solid var(--accent); }
+.lv span.max { box-shadow: 0 4px 14px var(--accent-soft); }
+.ticket.highlight { border-style: solid; }
+.cta { border-top: 3px solid var(--accent); }
+.nav-links a:hover { color: var(--accent); }
+
+/* Telegram popup */
+.tg-pop {
+  position: fixed; inset: 0; z-index: 120;
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+}
+.tg-pop.open { opacity: 1; pointer-events: auto; }
+.tg-box {
+  position: relative; width: 100%; max-width: 380px; text-align: center;
+  padding: 30px 24px 22px; border-radius: 20px;
+  background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+  transform: translateY(16px) scale(0.97); transition: transform 0.25s ease;
+}
+.tg-pop.open .tg-box { transform: none; }
+.tg-icon { width: 56px; height: 56px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-size: 1.6rem; }
+.tg-box h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 8px; }
+.tg-box p { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+.tg-box .btn { width: 100%; padding: 13px; }
+.tg-later { display: block; width: 100%; margin-top: 10px; padding: 10px; background: none; border: 0; color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; border-radius: 10px; }
+.tg-later:hover { color: var(--text); background: var(--surface2); }
+.tg-x { position: absolute; top: 10px; right: 12px; width: 32px; height: 32px; border-radius: 50%; border: 0; background: none; color: var(--muted); font-size: 1rem; cursor: pointer; }
+.tg-x:hover { background: var(--surface2); color: var(--text); }
