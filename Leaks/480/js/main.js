@@ -90,4 +90,45 @@
   } else {
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
+
+  // 5. Telegram popup: shows 30s after page open (active or idle)
+  var tg = document.getElementById('tg-pop');
+  if (tg) {
+    var DELAY = 30000, KEY = 'tgPopup', SNOOZE = 24 * 3600e3, JOINED = 30 * 864e5;
+    var lastFocus = null;
+    function store(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }
+    function blocked() {
+      try {
+        var v = JSON.parse(localStorage.getItem(KEY) || 'null');
+        return !!v && Date.now() < v.until;
+      } catch (e) { return false; }
+    }
+    function openTg() {
+      if (blocked() || tg.classList.contains('open')) return;
+      if (document.hidden) { // tab in background: wait until user comes back
+        document.addEventListener('visibilitychange', function w() {
+          if (!document.hidden) { document.removeEventListener('visibilitychange', w); openTg(); }
+        });
+        return;
+      }
+      lastFocus = document.activeElement;
+      tg.classList.add('open');
+      tg.setAttribute('aria-hidden', 'false');
+      document.getElementById('tg-join').focus();
+    }
+    function closeTg(ms) {
+      tg.classList.remove('open');
+      tg.setAttribute('aria-hidden', 'true');
+      store({ until: Date.now() + ms });
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+    document.getElementById('tg-later').addEventListener('click', function () { closeTg(SNOOZE); });
+    document.getElementById('tg-x').addEventListener('click', function () { closeTg(SNOOZE); });
+    document.getElementById('tg-join').addEventListener('click', function () { closeTg(JOINED); });
+    tg.addEventListener('click', function (e) { if (e.target === tg) closeTg(SNOOZE); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && tg.classList.contains('open')) closeTg(SNOOZE);
+    });
+    if (!blocked()) setTimeout(openTg, DELAY);
+  }
 })();
