@@ -10,12 +10,33 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
-  // 1. Fall back to live image URL if local asset is missing
-  document.querySelectorAll('img[data-fallback]').forEach(function (img) {
-    img.addEventListener('error', function () {
-      if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
-    }, { once: true });
+  // 1. Reliable image loading: fallback URL, then retries with cache-busting.
+  //    Also catches images that already failed BEFORE this script ran (the cause of "sometimes not loading").
+  function recover(img) {
+    var tries = +img.dataset.tries || 0;
+    var fb = img.dataset.fallback;
+    if (tries === 0 && fb && img.src !== fb) {
+      img.dataset.tries = 1;
+      img.src = fb;
+    } else if (tries < 4) {
+      img.dataset.tries = tries + 1;
+      var base = (fb || img.src).split('?')[0];
+      setTimeout(function () { img.src = base + '?r=' + Date.now(); }, 800 * tries);
+    }
+  }
+  var imgs = document.querySelectorAll('img[data-fallback]');
+  imgs.forEach(function (img) {
+    img.removeAttribute('loading'); // lazy loading can silently stall on slow networks
+    img.addEventListener('error', function () { recover(img); });
+    if (img.complete && img.naturalWidth === 0) recover(img); // already failed
   });
+  function retryBroken() {
+    imgs.forEach(function (img) {
+      if (img.complete && img.naturalWidth === 0) { img.dataset.tries = 1; recover(img); }
+    });
+  }
+  window.addEventListener('online', retryBroken);
+  window.addEventListener('load', function () { setTimeout(retryBroken, 1500); });
 
   // 2. Countdown to the Gilt Spin release
   var el = document.getElementById('count');
