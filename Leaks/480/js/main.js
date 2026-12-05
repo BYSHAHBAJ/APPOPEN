@@ -1,4 +1,15 @@
 (function () {
+  // 0. Light / dark theme toggle (remembers choice)
+  var root = document.documentElement;
+  var tbtn = document.getElementById('theme-btn');
+  if (tbtn) tbtn.addEventListener('click', function () {
+    var cur = root.getAttribute('data-theme') ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    var next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
   // 1. Fall back to live image URL if local asset is missing
   document.querySelectorAll('img[data-fallback]').forEach(function (img) {
     img.addEventListener('error', function () {
