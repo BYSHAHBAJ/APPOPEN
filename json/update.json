@@ -1,14 +1,14 @@
 {
   "version": "4.7.0",
-  "versionCode": 261126,
-  "apkUrl": "https://github.com/BYSHAHBAJ/APPOPEN/releases/download/120FPS/APNA.FPS.UNLOCKER_1.7.0.apk.apk",
+  "versionCode": 261206,
+  "apkUrl": "https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj",
   "packageName": "com.wildsoulfury.shahbaj",
   "forceUpdate": true,
   "playStoreStats": {
     "downloads": "500+",
-    "rating": 3.9,
-    "ratingCount": 12,
+    "rating": 4.8,
+    "ratingCount": 13,
     "reviews": []
   },
   "changelog": [
