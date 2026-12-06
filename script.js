@@ -1,6 +1,6 @@
 /**
- * APNA FPS UNLOCKER - High-Performance 120 FPS Animation Engine
- * Zero-Lag, GPU Accelerated, Cross-Platform (Android & Windows)
+ * APNA FPS UNLOCKER - Website interaction scripts
+ * UI interactions and compatibility helpers
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -367,7 +367,7 @@ document.addEventListener('DOMContentLoaded', () => {
       "Performance improvements & 120 FPS ultra-low latency engine",
       "BGMI 4.7 Update Support & PUBG Mobile regional compatibility",
       "Android 17 & Shizuku seamless service synchronization",
-      "Bug fixes, zero thermal throttling, and battery drain reduction"
+      "Stability improvements and compatibility updates"
     ]
   };
 
@@ -446,7 +446,7 @@ document.addEventListener('DOMContentLoaded', () => {
     while ((match = reviewRegex.exec(html)) !== null && count < 20) {
       const author = match[1] ? match[1].trim() : 'Google Play User';
       const stars = match[2] ? parseInt(match[2], 10) : 5;
-      const date = match[3] ? match[3].trim() : 'Google Play Verified';
+      const date = match[3] ? match[3].trim() : 'Google Play listing';
       const comment = match[4] ? match[4].replace(/<[^>]+>/g, '').trim() : '';
 
       if (comment && comment.length > 2) {
@@ -456,7 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
           avatar: author.charAt(0).toUpperCase(),
           rating: stars,
           date: date,
-          device: 'Google Play Verified User',
+          device: 'Google Play listing User',
           comment: comment,
           verified: true
         });
@@ -526,8 +526,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const avatarLetter = (r.name || 'G').charAt(0).toUpperCase();
       const safeComment = (r.comment || '').replace(new RegExp('"', 'g'), '&quot;');
       const safeAuthor = (r.name || 'Google Play User').replace(new RegExp('"', 'g'), '&quot;');
-      const safeDate = r.date || 'Google Play Verified';
-      const safeDevice = r.device || 'Google Play Verified User';
+      const safeDate = r.date || 'Google Play listing';
+      const safeDevice = r.device || 'Google Play listing User';
 
       return `
         <div class="review-card glass-panel" data-rating="${r.rating || 5}">
@@ -538,7 +538,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div>
                   <div class="font-bold text-sm theme-text-primary flex items-center gap-1.5">
                     <span>${safeAuthor}</span>
-                    <span class="text-cyan-400 text-xs" title="Google Play Verified User">✓</span>
+                    <span class="text-cyan-400 text-xs" title="Google Play listing User">✓</span>
                   </div>
                   <div class="text-[11px] theme-text-muted">${safeDevice}</div>
                 </div>
@@ -557,7 +557,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <svg class="w-3 h-3" viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 59.9.2.2z"/><path d="M47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0z"/><path d="M385.4 337.8L104.6 499l220.7-221.3 60.1 60.1z"/><path d="M486.8 238.5L403.4 191l-78.1 78.1 78.1 78.1 83.4-47.5c17.5-10 25.3-24.8 25.3-30.6s-7.8-20.6-25.3-30.6z"/></svg>
               Google Play Review
             </span>
-            <span class="text-emerald-400 font-semibold">120 FPS Verified</span>
+            <span class="text-emerald-400 font-semibold">User feedback</span>
           </div>
         </div>
       `;
@@ -802,7 +802,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     // 10. APNA GAMING AI ASSISTANT (LLM BOT WIDGET)
     // Deep In-Page Semantic Indexing: FAQs, Features, Processor Matrix,
-    // Shizuku Setup, Anti-Ban Science, Low-RAM Modes, Gyro Sync & In-Page Deep-Linking
+    // Shizuku Setup, Safety & Compatibility, Low-RAM Modes, Gyro Sync & In-Page Deep-Linking
     // ==========================================
     const aiBotTrigger = document.getElementById('aiBotTrigger');
     const aiChatPanel = document.getElementById('aiChatPanel');
@@ -865,7 +865,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </div>
         `;
-        renderFollowUpChips(['🛒 Google Play Store', '📥 Download APK', '📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Anti-Ban Architecture', '📖 Step-by-Step Guide']);
+        renderFollowUpChips(['🛒 Google Play Store', '📥 Download APK', '📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Safety & Compatibility', '📖 Step-by-Step Guide']);
       });
     }
 
@@ -957,9 +957,9 @@ document.addEventListener('DOMContentLoaded', () => {
           text: `🔄 <strong>1-Tap Default Restore (Website Feature #6 & FAQ #9):</strong><br>
           Agar kisi setting ke baad game crash ho ya aap normal factory mode par lautna chahte hain:<br><br>
           • <strong>Solution:</strong> APNA FPS UNLOCKER app me <strong>'Restore Default Settings'</strong> ka dedicated button diya gaya hai.<br>
-          • <strong>Zero Data Loss:</strong> Ek tap me aapka game aur display refresh rate original official state me restore ho jata hai bina kisi game file ko nuksan pahunchaye!<br><br>
+          • <strong>Restore:</strong> Use the app-managed default option to revert settings changed through the app. Keep a backup of any manual settings you change separately.<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ View FAQ #9 On Page →</button>`,
-          chips: ['⚡ How to Install', '🛡️ Anti-Ban Architecture', '📥 Download APK']
+          chips: ['⚡ How to Install', '🛡️ Safety & Compatibility', '📥 Download APK']
         };
       }
 
@@ -971,36 +971,27 @@ document.addEventListener('DOMContentLoaded', () => {
           BGMI me real-time 90 FPS ya 120 FPS verify karne ka sabse authentic tarika:<br><br>
           1. Apne phone ka in-built <strong>Game Turbo / Game Space / Ultra Game Mode</strong> (Xiaomi, OnePlus, Realme, iQOO, Samsung) open karein.<br>
           2. Wahan floating <strong>Real-time FPS Monitor</strong> ko enable karein.<br>
-          3. Match start hone par wahan live <strong>90 FPS ya 120 FPS</strong> lock dikhega!<br><br>
+          3. Match me actual frame rate device overlay me check karein; selected profile guaranteed FPS lock nahi karta.<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ View FAQ #8 On Page →</button>`,
           chips: ['⚡ Try Simulator', '📱 Check Device', '📥 Download APK']
         };
       }
 
-      // FAQ #3: 60Hz / 90Hz Display Reality vs 120 FPS Render
+      // FAQ #3: Display refresh-rate limits
       if (['60hz', '90hz', 'refresh rate', 'display limit', 'screen hz', 'panel 60', 'kya 60hz', '60 hz', '90 hz'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'display_hz';
         return {
-          text: `📱 <strong>60Hz / 90Hz vs 120 FPS (Website FAQ #3 Explained):</strong><br>
-          • <strong>Touch & Latency Faayda:</strong> App aapke phone ka internal render rate 120 FPS (8.3ms frame time) par boost karta hai, jisse touch gyro reaction instantaneous ho jata hai!<br>
-          • <strong>Visual Panel Reality:</strong> Screen visually utne hi frames display karegi jitna panel ka hardware limit hai (jaise 60Hz par 60 frames, 90Hz par 90 frames).<br>
-          • <strong>Verdict:</strong> 60Hz phones par bhi micro-stutter aur combat frame drops 100% khatam ho jate hain!<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ View FAQ #3 On Page →</button>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors ml-2" data-target="simulator">⚡ Try 120 FPS Simulator →</button>`,
-          chips: ['⚡ 120 FPS Simulator', '📱 Check Device', '📥 Download APK']
+          text: `📱 <strong>Display Refresh Rate and FPS:</strong><br>A 60Hz panel can refresh up to 60 times per second, while a 90Hz or 120Hz panel has a higher hardware refresh limit. A selected game profile cannot change the physical display limit or guarantee that a game renders at that rate. Actual FPS depends on the phone, game build, temperature and in-game support.`,
+          chips: ['⚡ FPS Guide', '📱 Check Device', '📥 Download APK']
         };
       }
 
-      // FAQ #4: Low-End Devices & 4GB / 6GB RAM Mode
+      // FAQ #4: Lower-memory devices
       if (['4gb', '6gb ram', 'low end', 'sasta phone', 'ram kam', 'kam ram', '3gb', '2gb', 'purana phone', 'budget phone'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'low_end_ram';
         return {
-          text: `💡 <strong>4GB & 6GB RAM Low-End Devices Optimization (Website FAQ #4):</strong><br>
-          Haan! Low-end phones ke liye app me specific <strong>Smooth + 60/90 FPS Config Profile</strong> hai:<br><br>
-          • <strong>RAM Cleaner Engine:</strong> Unnecessary background services ko automatically freeze karke game ko 95%+ CPU/GPU allocation deta hai.<br>
-          • <strong>Zero Lag in Hot-Drops:</strong> Boot camp aur Pochinki me hone wale sudden frame freezes ko eliminate karta hai.<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ View FAQ #4 On Page →</button>`,
-          chips: ['🔥 Fix Heating', '⚡ How to Install', '📥 Download APK']
+          text: `💡 <strong>Lower-memory Android phones:</strong><br>Available profile choices depend on the device, Android version and game build. Close unused apps, keep enough free storage, use the game's supported graphics options and avoid profiles that are not offered for your device. No setting can guarantee that frame drops will disappear.`,
+          chips: ['📱 Check Device', '📖 FPS Guide', '📥 Download APK']
         };
       }
 
@@ -1013,39 +1004,29 @@ document.addEventListener('DOMContentLoaded', () => {
           text: `🔄 <strong>Game Update ke Baad FPS Restore Karna (Website FAQ #5):</strong><br>
           Jab bhi KRAFTON BGMI ya PUBG ka naya patch (jaise 4.7 update) launch karta hai:<br><br>
           1. <strong>APNA FPS UNLOCKER</strong> app open karein.<br>
-          2. Naya update edition select karein.<br>
-          3. Ek tap me <strong>'Apply 120 FPS'</strong> karein.<br>
-          Aapki sabhi high-framerate settings instantly re-bind ho jayengi!<br><br>
+          2. Apna installed game edition select karein.<br>
+          3. App me currently listed, device-compatible profile choose karein.<br>
+          Game update ke baad compatibility dobara verify karein.<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ View FAQ #5 On Page →</button>`,
           chips: ['📥 Download Latest APK', '⚡ How to Install', '📱 Check Device']
         };
       }
 
-      // Feature #5: Ultra Touch & Gyro Zero Delay
+      // Feature #5: Touch and gyroscope settings
       if (['gyro', 'gyroscope', 'delay', 'touch latency', 'touch response', 'touch sampling', 'flick', 'sensi', 'sensitivity', 'recoil'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'touch_gyro';
         return {
-          text: `🎯 <strong>Ultra Touch & Gyro Zero Delay Engine (Website Feature #5):</strong><br>
-          • <strong>8.3ms Frame Pairing:</strong> APNA FPS UNLOCKER display touch sampling rate ko game ke 120 FPS frame cycle ke sath perfect sync karta hai.<br>
-          • <strong>Flick Response:</strong> Fast gyroscope flicks, close-range jiggle aur sniper quick-scopes me zero millisecond delay rehta hai.<br>
-          • <strong>No Desync:</strong> Spray control laser-accurate feel hota hai!<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="features">⚡ View Touch & Gyro Feature →</button>`,
-          chips: ['⚡ 120 FPS Simulator', '📱 Check Device', '📥 Download APK']
+          text: `🎯 <strong>Touch and Gyroscope:</strong><br>Touch sampling, input latency and gyroscope response are controlled by your phone hardware, system settings and the game. APNA FPS UNLOCKER cannot guarantee zero delay or alter the physical touch-sampling capability of a device.`,
+          chips: ['📱 Device compatibility', '📖 FPS Guide', '⚙️ In-game settings']
         };
       }
 
-      // Game Editions & Regions Supported (Specs Table)
-      if (['kr version', 'korea', 'global', 'bgmi air', 'lite', 'vietnam', 'taiwan', 'tw', 'vn', 'edition support', 'kon kon sa game'].some(w => rawQ.includes(w))) {
+      // Game editions and regions
+      if (['kr version', 'korea', 'global', 'bgmi air', 'flash', 'lite', 'vietnam', 'taiwan', 'tw', 'vn', 'edition support', 'kon kon sa game'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'game_editions';
         return {
-          text: `🎮 <strong>All Supported Game Editions (From Website Specs Table):</strong><br><br>
-          • <strong>BGMI 4.7 (India 🇮🇳):</strong> Up to 120 / 165 FPS (100% Anti-Ban Safe)<br>
-          • <strong>BGMI AIR / Lite (India 🇮🇳):</strong> Up to 90 FPS Ultra-Smooth<br>
-          • <strong>PUBG MOBILE 4.7 (Global 🌐):</strong> Up to 120 FPS Locked<br>
-          • <strong>PUBG MOBILE KR (Korea / Japan 🇰🇷):</strong> Up to 120 FPS<br>
-          • <strong>PUBG MOBILE TW / VN (Taiwan & Vietnam 🇻🇳):</strong> Up to 120 FPS<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="specs">📊 View Full Compatibility Table →</button>`,
-          chips: ['⚡ How to Install', '🛡️ Anti-Ban Architecture', '📥 Download APK']
+          text: `🎮 <strong>Game Edition Compatibility:</strong><br>Choose only an edition explicitly listed in the app for your installed game build. Flash and Air FPS features are not supported at this time. Global, KR, TW and VN availability can vary by app release and game version; check the current options in the app rather than assuming every region or device is supported.`,
+          chips: ['📖 BGMI / PUBG FPS Guide', '📱 Check Device', '📥 Download APK']
         };
       }
 
@@ -1073,27 +1054,21 @@ document.addEventListener('DOMContentLoaded', () => {
           text: `📊 <strong>Official App Specifications (Latest v${live.version}):</strong><br>
           • <strong>App Name:</strong> APNA FPS UNLOCKER<br>
           • <strong>Release Version:</strong> v${live.version} (Live Decoupled Engine)<br>
-          • <strong>Package Size:</strong> ~15 MB (Direct Fastly/GitHub APK, Zero Ads)<br>
+          • <strong>Package:</strong> Android application; check the current store listing for download details<br>
           • <strong>Android Support:</strong> Android 9.0 up to Android 17<br>
-          • <strong>Root Required:</strong> No (Shizuku Wireless Debugging Support)<br>
-          • <strong>Developer:</strong> Cipher Leaks • <strong>License:</strong> 100% Free<br><br>
+          • <strong>Root:</strong> Not required for standard use; some actions may request Android permissions such as Shizuku<br>
+          • <strong>Developer:</strong> NextGen SHAHBAJ<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="specs">📊 View Full Specs Table On Page →</button>`,
-          chips: ['📖 How to Install', '🛡️ Anti-Ban Architecture', '📥 Download APK']
+          chips: ['📖 How to Install', '🛡️ Safety & Compatibility', '📥 Download APK']
         };
       }
 
-      // 3. Safety Architecture & Anti-Ban (Direct from #safety section)
-      if (['ban', 'anti ban', 'safe', 'safety', 'active.sav', 'pak file', 'id ban', 'account ban', 'cheat', 'hack', 'third party', '10 saal', 'illegal', 'risk'].some(w => rawQ.includes(w))) {
+      // 3. Safety and compatibility information
+      if (['ban', 'anti ban', 'safe', 'safety', 'account ban', 'restriction', 'policy'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'safety';
         return {
-          text: `🛡️ <strong>Why APNA FPS UNLOCKER is 100% Safe (Website Architecture):</strong><br>
-          Website ke Safety section me saaf bataya gaya hai ki ordinary GFX tools aur Telegram configs game ki <code>Active.sav</code> ya OBB <code>.pak</code> files ko overwrite karte hain, jisse KRAFTON server anti-cheat MD5 mismatch detect karke permanent ID ban laga deta hai.<br><br>
-          <strong>APNA FPS UNLOCKER Alag Kaise Hai?</strong><br>
-          • Yeh Android ke official <strong>Display SurfaceManager</strong> aur <strong>Shizuku Wireless Debugging API</strong> ka use karta hai.<br>
-          • Game ki installation files me zero tampering hoti hai.<br>
-          • <strong>Google Play Protect certified</strong> hai aur 0 ban rate hai!<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="safety">🛡️ Open Safety Architecture Section →</button>`,
-          chips: ['⚡ How to Install', '📱 Check Device', '📥 Download APK']
+          text: `🛡️ <strong>Safety &amp; Compatibility:</strong><br>No third-party utility can guarantee a game-account outcome. APNA FPS UNLOCKER is an independent Android utility and is not affiliated with the game publishers. Review the current game rules and the device compatibility notes before using a profile.`,
+          chips: ['📱 Check Device', '📖 BGMI 4.7 Guide', '📥 Download Options']
         };
       }
 
@@ -1118,9 +1093,9 @@ document.addEventListener('DOMContentLoaded', () => {
         conversationContext.lastTopic = 'screenshots';
         return {
           text: `📸 <strong>In-Game Proof & HD Screenshots:</strong><br>
-          Website ke Screenshots section me live verified game captures hain:<br>
-          • 165 FPS Extreme settings toggle<br>
-          • Real-time performance HUD overlay (8.3ms locked)<br>
+          Website ke Screenshots section me product and game-interface images hain:<br>
+          • Available FPS profile options (device and game dependent)<br>
+          • Example performance HUD views<br>
           • BGMI Lobby & Combat graphics preference synchronization<br>
           • Colorful vs Realistic visual styles comparison<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="screenshots">📸 View 16:9 HD Gallery On Page →</button>`,
@@ -1128,21 +1103,13 @@ document.addEventListener('DOMContentLoaded', () => {
         };
       }
 
-      // 6. Processor Matrix from Website #processors section
+      // 6. Processor and device compatibility
       if (['processor', 'snapdragon', 'dimensity', 'exynos', 'tensor', 'gpu', 'adreno', 'mali'].some(w => rawQ.includes(w)) ||
           ['8 gen', '870', '888', '778g', '9000', '9200', '9300', '8200', '8100', '7200', 'g99'].some(w => nlp.includes(w))) {
         conversationContext.lastTopic = 'processors';
         return {
-          text: `📱 <strong>Best FPS Settings by Processor (From Website Matrix):</strong><br><br>
-          • <strong>Snapdragon 8 Gen 1 / 2 / 3 / Elite:</strong> 120 FPS Locked (Ultra Smooth / HDR)<br>
-          • <strong>Snapdragon 870 / 888 / 7+ Gen 2:</strong> 90 / 120 FPS Stable<br>
-          • <strong>Snapdragon 778G / 695:</strong> 60 / 90 FPS Stable<br>
-          • <strong>Dimensity 9000 / 9200 / 9300 / 9400:</strong> 120 FPS Extreme<br>
-          • <strong>Dimensity 8100 / 8200 / 7200 / 8300:</strong> 90 / 120 FPS Stable<br>
-          • <strong>Helio G99 / G96:</strong> 60 FPS Locked (Zero Throttle)<br>
-          • <strong>Exynos 2400 / 2200 & Tensor G2/G3/G4:</strong> 90 / 120 FPS Supported<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="processors">📱 View Full Processor Matrix →</button>`,
-          chips: ['⚡ Shizuku Setup', '🔥 Fix Heating', '📥 Download APK']
+          text: `📱 <strong>Processor compatibility:</strong><br>A chipset name alone cannot confirm a supported FPS mode. The display refresh rate, phone firmware, game edition, game patch and thermal behaviour also matter. Open APNA FPS UNLOCKER and select only the profile options currently shown for your installed game.`,
+          chips: ['📱 Check Device', '📖 FPS Guide', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1150,17 +1117,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (['faq', 'question', 'sawal', 'doubt', 'madad'].some(w => rawQ.includes(w))) {
         conversationContext.lastTopic = 'faq';
         return {
-          text: `❓ <strong>Frequently Asked Questions (10 Verified FAQs on Page):</strong><br>
-          Website ke FAQ section me gamers ke top sawalon ke detailed solutions available hain:<br>
-          1. Account Ban Safety Guarantee<br>
-          2. Root vs No-Root / Shizuku details<br>
-          3. 60Hz / 90Hz vs 120Hz display refresh panel behavior<br>
-          4. 4GB / 6GB RAM low-end device optimization<br>
-          5. Game update hone par FPS settings restore karna<br>
-          6. Crash recovery aur default settings reset<br>
-          7. Live FPS meter check karne ka tarika<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="faq">❓ Open FAQ Accordion On Page →</button>`,
-          chips: ['🛡️ Anti-Ban Architecture', '⚡ How to Install', '📥 Download APK']
+          text: `❓ <strong>Frequently Asked Questions:</strong><br>The website covers supported game editions, device compatibility, display refresh-rate limits, Android permissions, troubleshooting, temperature and battery use, and restoring default settings. Flash and Air FPS features are not supported at this time.`,
+          chips: ['🛡️ Safety & Compatibility', '📖 BGMI / PUBG FPS Guide', '📥 Download APK']
         };
       }
 
@@ -1175,18 +1133,12 @@ document.addEventListener('DOMContentLoaded', () => {
         };
       }
 
-      // 9. Heating, Frame Drops & Joyose/GOS Throttling (From #features section & FAQ #7)
+      // 9. Temperature, battery and frame stability
       if (['heat', 'garam', 'throttle', 'battery', 'drain', 'temp', 'temperature', 'hot', 'drop hota', 'fps drop', 'frame drop', 'freeze', 'lag'].some(w => rawQ.includes(w))) {
+        conversationContext.lastTopic = 'device_temperature';
         return {
-          text: `🔥 <strong>Zero Thermal Throttling & Battery Shield (Feature #4 & FAQ #7):</strong><br>
-          BGMI me 10–15 minute khelne ke baad FPS 120 se drop hone ka karan OEM <em>Thermal Throttling</em> (jaise Xiaomi Joyose, Samsung GOS, ya OnePlus Battery service) hota hai.<br><br>
-          <strong>Website Par Bataya Gaya Solution:</strong><br>
-          1. <strong>APNA FPS UNLOCKER</strong> me <em>"Smart Thermal & Battery Shield"</em> activate karein.<br>
-          2. Phone Settings > Battery me <strong>Performance Mode</strong> select karein.<br>
-          3. Graphics me <strong>Smooth + 120 FPS</strong> rakhein.<br>
-          4. Average temperature 38°C se 42°C ke beech perfectly stable rahega! ❄️<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="features">⚡ View Pro Features Section →</button>`,
-          chips: ['🎮 Best Graphics Setting', '🛡️ Anti-Ban Architecture', '📥 Download APK']
+          text: `🌡️ <strong>Heat, battery and frame drops:</strong><br>Higher frame rates can increase CPU/GPU workload, battery use and heat. Actual behaviour varies by phone, cooling, room temperature and game settings. If the phone becomes unusually hot, lower the graphics or FPS setting and let it cool. Do not disable or bypass the phone's thermal protections.`,
+          chips: ['📱 Check Device', '📖 FPS Guide', '⚙️ Restore Defaults']
         };
       }
 
@@ -1197,10 +1149,10 @@ document.addEventListener('DOMContentLoaded', () => {
           1. Play Store se <strong>Shizuku</strong> app install karein (Zero Root required).<br>
           2. Phone Settings > <em>About Phone</em> me Build Number par 7 baar tap karke Developer Options enable karein.<br>
           3. Developer Options me <strong>Wireless Debugging</strong> ON karein.<br>
-          4. <strong>Pairing Trick:</strong> Split-screen open karein. Shizuku me 'Pairing' tap karein aur notification ka 6-digit code enter karein.<br>
+          4. <strong>Pairing Trick:</strong> Split-screen open karein. Shizuku ki official on-screen pairing instructions follow karein; pairing ke liye device par developer options aur wireless debugging available hone chahiye.<br>
           5. Shizuku 'Started' show karega! Ab APNA FPS UNLOCKER me 120 FPS apply karein bina PC ya root ke!<br><br>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="how-to-install">📖 View Visual Guide On Page →</button>`,
-          chips: ['🛡️ Anti-Ban Safety', '📱 Check Device', '📥 Download APK']
+          chips: ['🛡️ Safety & Compatibility', '📱 Check Device', '📥 Download APK']
         };
       }
 
@@ -1235,14 +1187,14 @@ document.addEventListener('DOMContentLoaded', () => {
       if (matchedFlagship) {
         conversationContext.userDevice = matchedFlagship.toUpperCase();
         return {
-          text: `🔥 <strong>100% CONFIRMED FOR ${conversationContext.userDevice}:</strong><br>
-          Aapka device high-performance processor aur 120Hz/144Hz AMOLED panel ke sath aata hai.<br><br>
-          • <strong>Supported Mode:</strong> 90 FPS & 120 FPS Ultra-Smooth<br>
-          • <strong>Touch Gyro Response:</strong> 8.3ms instant tracking<br>
-          • <strong>Thermals:</strong> Zero throttling with APNA FPS UNLOCKER engine!<br><br>
+          text: `🔥 <strong>Compatibility notes for ${conversationContext.userDevice}:</strong><br>
+          A model-name match is only a general reference and does not confirm the display panel or game compatibility.<br><br>
+          • <strong>Profile options:</strong> Check the FPS options actually shown for your installed game build.<br>
+          • <strong>Touch response:</strong> Depends on your device hardware and settings.<br>
+          • <strong>Thermals:</strong> Actual thermal behaviour varies by phone and environment.<br><br>
           <a href="${live.apkUrl}" target="_blank" rel="noopener" class="px-3.5 py-1.5 btn-cyber-primary text-xs inline-block rounded-lg font-bold">Download Latest APK (v${live.version})</a>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors ml-2" data-target="processors">View Processor Settings →</button>`,
-          chips: ['⚡ Shizuku Setup', '🔥 Fix Heating', '🛡️ Anti-Ban Architecture']
+          chips: ['⚡ Shizuku Setup', '🔥 Fix Heating', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1250,13 +1202,13 @@ document.addEventListener('DOMContentLoaded', () => {
       if (matchedMidrange) {
         conversationContext.userDevice = matchedMidrange.toUpperCase();
         return {
-          text: `⚡ <strong>90 FPS SMOOTH CONFIRMED FOR ${conversationContext.userDevice}:</strong><br>
-          Aapke device me 90Hz / 120Hz screen supported hai.<br><br>
-          • <strong>Recommended Mode:</strong> <strong>Smooth + 90 FPS</strong> locked mode.<br>
-          • <strong>Faayda:</strong> Long rank-push matches me battery kam kharch hogi aur zero thermal drop rahega!<br><br>
+          text: `📱 <strong>General compatibility reference for ${conversationContext.userDevice}:</strong><br>
+          Model-name matching does not confirm the display refresh rate or game FPS support.<br><br>
+          • <strong>Profile:</strong> Check the FPS options shown in the app for your current game build.<br>
+          • Battery use and sustained frame rate vary by phone, cooling, ambient temperature and game settings.<br><br>
           <a href="${live.apkUrl}" target="_blank" rel="noopener" class="px-3.5 py-1.5 btn-cyber-primary text-xs inline-block rounded-lg font-bold">Download APK (v${live.version})</a>
           <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors ml-2" data-target="processors">View Settings Matrix →</button>`,
-          chips: ['⚡ Shizuku Setup', '🎮 Best Graphics Setting', '🛡️ Anti-Ban Architecture']
+          chips: ['⚡ Shizuku Setup', '🎮 Best Graphics Setting', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1265,9 +1217,9 @@ document.addEventListener('DOMContentLoaded', () => {
         conversationContext.userDevice = matchedBudget.toUpperCase();
         return {
           text: `📱 <strong>Budget Device Optimization Mode (${conversationContext.userDevice}):</strong><br>
-          Website ke FAQ #4 ke mutabiq: Aapka phone 60Hz panel ke sath aata hai (hardware limit 60 FPS hoti hai).<br><br>
-          • <strong>APNA FPS UNLOCKER Magic:</strong> Yeh device me <strong>Super-Smooth 60 FPS + Anti-Stutter Engine</strong> apply karega jisse combat freeze aur lag 100% khatam ho jata hai!<br><br>
-          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="features">View Anti-Stutter Features →</button>`,
+          Model-name matching cannot confirm your screen refresh rate or a supported in-game frame-rate option.<br><br>
+          • Select only a profile shown as compatible for your device. No profile can guarantee that lag or frame drops will disappear.<br><br>
+          <button type="button" class="ai-jump-btn px-3 py-1.5 rounded-lg border theme-border text-emerald-400 font-bold hover:border-emerald-400 transition-colors" data-target="features">View Compatibility Notes →</button>`,
           chips: ['🔥 Fix Heating', '⚡ How to Install', '📥 Download APK']
         };
       }
@@ -1293,9 +1245,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return {
           text: `🛒 <strong>Official Google Play Store Release:</strong><br>
           Haan! APNA FPS UNLOCKER ab <strong>Google Play Store</strong> par officially available hai:<br><br>
-          • <strong>Direct 1-Tap Launch:</strong> Play Store app direct open karke 1 click me install karein.<br>
-          • <strong>Google Play Protect Safe:</strong> 100% verified & safe from malware or ban risk.<br>
-          • <strong>Auto Updates:</strong> Future BGMI & PUBG updates automatically sync honge.<br>
+          • <strong>Direct 1-Tap Launch:</strong> Play Store app open karke standard store installation flow follow karein.<br>
+          • Install through the official Google Play listing and review the current app permissions.<br>
+          • Check the app listing for updates; game compatibility can change after game patches.<br>
           • <strong>Package:</strong> <code>com.wildsoulfury.shahbaj</code><br><br>
           <a href="${live.playStoreUrl}" target="_blank" rel="noopener" data-dynamic="playstore-url" class="px-4 py-2 btn-playstore text-xs inline-flex items-center gap-2 rounded-lg font-bold shadow-lg mr-2 my-1">
             <span>🛒 Open Google Play Store →</span>
@@ -1303,7 +1255,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <a href="${live.apkUrl}" target="_blank" rel="noopener" data-dynamic="download-url" class="px-3.5 py-2 btn-cyber-primary text-xs inline-block rounded-lg font-bold shadow-lg my-1">
             📥 Direct APK
           </a>`,
-          chips: ['🛒 Google Play Store', '📥 Download APK', '⚡ How to Install', '🛡️ Anti-Ban Architecture']
+          chips: ['🛒 Google Play Store', '📥 Download APK', '⚡ How to Install', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1321,7 +1273,7 @@ document.addEventListener('DOMContentLoaded', () => {
           • <strong>Public Reviews:</strong> <span class="text-cyan-400 font-bold">${reviewCount} reviews</span><br><br>
           ${reviewCount === 0 ? 'Abhi tak Play Store par koi review submit nahi hua hai. Aap pehle verified gamer baniye jo apna 120 FPS experience share kare!' : 'Gamers ke live verified reviews niche section me live sync ho rahe hain.'}<br><br>
           <button type="button" class="ai-jump-btn text-xs text-amber-400 font-bold hover:underline" data-target="reviews">Read Live Reviews Wall On Page ↓</button>`,
-          chips: ['🛒 Google Play Store', '📥 Download APK', '📱 Check Device', '🛡️ Anti-Ban Architecture']
+          chips: ['🛒 Google Play Store', '📥 Download APK', '📱 Check Device', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1335,7 +1287,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <span>🛒 Open Google Play Store →</span>
           </a><br><br>
           2. <strong>Direct Web APK (v${live.version}):</strong><br>
-          • Fast direct mirror (~15 MB, zero ads, no Google login needed).<br>
+          • Direct APK download is also available from the official site.<br>
           <a href="${live.apkUrl}" target="_blank" rel="noopener" data-dynamic="download-url" class="px-4 py-2 btn-cyber-primary text-xs inline-block rounded-lg font-bold shadow-md my-1.5">
             <span>📥 Download Direct APK →</span>
           </a><br><br>
@@ -1349,12 +1301,12 @@ document.addEventListener('DOMContentLoaded', () => {
         return {
           text: `📱 <strong>Follow-up for ${conversationContext.userDevice}:</strong><br>
           Aapke <strong>${conversationContext.userDevice}</strong> par best performance ke liye:<br>
-          1. <strong>APNA FPS UNLOCKER</strong> se 120 FPS apply karein.<br>
-          2. Game settings me <strong>Graphics: Smooth + Frame Rate: 120 FPS (Ultra Extreme)</strong> rakhein.<br>
+          1. <strong>APNA FPS UNLOCKER</strong> me apna installed game select karein.<br>
+          2. Game graphics menu me wahi frame-rate setting choose karein jo game officially offer karta hai.<br>
           3. Phone ke Game Turbo me Touch Sensitivity ko maximum karein.<br><br>
           <a href="${live.apkUrl}" target="_blank" rel="noopener" class="px-3 py-1 btn-cyber-primary text-xs inline-block rounded font-bold">Download APK</a>
           <button type="button" class="ai-jump-btn px-3 py-1 rounded border theme-border text-xs text-emerald-400 font-bold ml-2" data-target="processors">View Processor Settings →</button>`,
-          chips: ['⚡ Shizuku Setup', '🔥 Fix Heating', '🛡️ Anti-Ban Architecture']
+          chips: ['⚡ Shizuku Setup', '🔥 Fix Heating', '🛡️ Safety & Compatibility']
         };
       }
 
@@ -1362,14 +1314,14 @@ document.addEventListener('DOMContentLoaded', () => {
       return {
         text: `💡 <strong>APNA AI Website Intelligence:</strong><br>
         Aapka sawal: <em>"${query}"</em><br><br>
-        APNA FPS UNLOCKER Android 9 se 17 tak sabhi smartphones par BGMI 4.7 & PUBG Mobile me <strong>90 FPS & 120 FPS</strong> bina root ke unlock karne ke liye 100% tested hai.<br><br>
+        APNA FPS UNLOCKER is an Android utility with profile options for supported BGMI and PUBG Mobile builds. Device, display and game-version compatibility vary.<br><br>
         Website ke direct sections explore karne ke liye tap karein:<br>
         • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="simulator">⚡ Try 120 FPS Motion Simulator</button><br>
         • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="processors">📱 Check Processor FPS Matrix</button><br>
-        • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="safety">🛡️ Anti-Ban Safety Architecture</button><br>
+        • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="safety">🛡️ Safety & Compatibility</button><br>
         • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="specs">📊 App Technical Specifications</button><br>
         • <button type="button" class="ai-jump-btn text-emerald-400 font-bold hover:underline" data-target="faq">❓ 10 Frequently Asked Questions</button>`,
-        chips: ['📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Anti-Ban Architecture', '📖 Step-by-Step Guide', '📥 Download APK']
+        chips: ['📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Safety & Compatibility', '📖 Step-by-Step Guide', '📥 Download APK']
       };
     };
 
@@ -1405,7 +1357,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Initial follow up chips
-    renderFollowUpChips(['🛒 Google Play Store', '★ Real Player Reviews', '📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Anti-Ban Architecture']);
+    renderFollowUpChips(['🛒 Google Play Store', '★ Real Player Reviews', '📱 Check Device', '⚡ 120 FPS Simulator', '🛡️ Safety & Compatibility']);
   }
 
   // ==========================================
@@ -1494,7 +1446,7 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['poco x6 pro', 'poco x6', 'redmi k70e', 'dimensity 8300', '8300 ultra', 'poco'],
         title: 'Poco X6 Pro / Dimensity 8300 Ultra',
         fps: '120 FPS',
-        status: 'Verified 120 FPS Locked',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS (Ultra Extreme)',
         temp: '37.5°C Average Hot Drops',
         gyro: '8.3ms Frametime Pacing',
@@ -1505,7 +1457,7 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['oneplus 12r', 'oneplus 11r', 'oneplus 12', 'oneplus 11', 'oneplus', 'snapdragon 8 gen 2', '8 gen 2'],
         title: 'OnePlus 12R / 11R (Snapdragon 8 Gen 2 / 8+ Gen 1)',
         fps: '120 FPS',
-        status: 'Verified 120 FPS Locked',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS (HDR Supported)',
         temp: '36.8°C Dual Cryo-Velocity',
         gyro: 'Instant 8.3ms Gyro Combat',
@@ -1516,9 +1468,9 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['iqoo neo 9 pro', 'iqoo neo 7 pro', 'iqoo 12', 'iqoo z9', 'iqoo', 'neo 9', 'snapdragon 8 gen 3', '8 gen 3'],
         title: 'iQOO Neo 9 Pro / iQOO 12 (Snapdragon 8 Gen 2/3)',
         fps: '120 / 144 FPS',
-        status: 'Verified 120 / 144 FPS',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS / Super Resolution',
-        temp: '38.2°C Hot Drops Stable',
+        temp: 'Temperature varies',
         gyro: 'Ultra-Fast 3000Hz Instant Touch',
         badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40',
         note: 'Supercomputing chip frame interpolation natively synced with zero input lag.'
@@ -1527,20 +1479,20 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['realme gt 6t', 'realme gt 6', 'realme gt neo', 'realme', 'gt 6t', 'snapdragon 7+ gen 3'],
         title: 'Realme GT 6T / GT 6 (Snapdragon 7+ Gen 3 / 8s Gen 3)',
         fps: '120 FPS',
-        status: 'Verified 120 FPS Locked',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS (Extreme+)',
-        temp: '37.0°C Iceberg Vapor Chamber',
+        temp: 'Temperature varies',
         gyro: '8.3ms Touch Gyroscope',
         badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40',
-        note: 'Realme UI 5.0 screen auto-throttle bypassed safely without root.'
+        note: 'Actual refresh-rate behaviour depends on device firmware and manufacturer settings.'
       },
       {
         names: ['redmi note 13 pro+', 'redmi note 13 pro', 'redmi note 12 pro', 'redmi note 13', 'redmi', 'dimensity 7200'],
         title: 'Redmi Note 13 Pro+ / Dimensity 7200 Ultra',
         fps: '90 & 120 FPS',
-        status: 'Supported (90 / 120 FPS)',
+        status: 'Check available app profiles',
         graphics: 'Smooth + 90 FPS / 120 FPS',
-        temp: '38.5°C Sustained Load',
+        temp: 'Temperature varies',
         gyro: 'Fast Gyro Tracking',
         badge: 'bg-cyan-500/20 text-cyan-400 border-cyan-500/40',
         note: 'Recommended: Smooth + 90 FPS for competitive ranked battery endurance.'
@@ -1549,9 +1501,9 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['poco f6', 'xiaomi 14 civi', 'snapdragon 8s gen 3', '8s gen 3', 'poco f5'],
         title: 'Poco F6 / Xiaomi 14 Civi (Snapdragon 8s Gen 3)',
         fps: '120 FPS',
-        status: 'Verified 120 FPS Locked',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS (Ultra Extreme)',
-        temp: '37.8°C Hot Drops Tested',
+        temp: 'Temperature varies',
         gyro: 'Ultra-Low 8.3ms Response',
         badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40',
         note: 'Adreno 735 GPU renders true 120 FPS with zero frame pacing jitter.'
@@ -1560,9 +1512,9 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['helio g99', 'helio g96', 'helio g95', 'redmi 12', 'infinix note 30', 'infinix', 'poco m5', 'g99'],
         title: 'MediaTek Helio G99 / G96 (Budget Gaming Phones)',
         fps: '60 & 90 FPS',
-        status: 'Supported (Smooth 60/90 FPS)',
+        status: 'Check available app profiles',
         graphics: 'Smooth + 60 FPS (90 FPS on 90Hz Displays)',
-        temp: '36.5°C Ultra-Low Power',
+        temp: 'Temperature varies',
         gyro: 'Clean Gyro Aiming',
         badge: 'bg-amber-500/20 text-amber-400 border-amber-500/40',
         note: 'Hardware limits max refresh to 90Hz. Unlocks maximum possible stable FPS.'
@@ -1571,12 +1523,12 @@ document.addEventListener('DOMContentLoaded', () => {
         names: ['samsung s24', 'samsung s23', 's24 ultra', 's23 ultra', 'galaxy s23', 'galaxy s24', 'samsung'],
         title: 'Samsung Galaxy S24 / S23 Series (Snapdragon 8 Gen 3 for Galaxy)',
         fps: '120 FPS',
-        status: 'Verified 120 FPS Dynamic Sync',
+        status: 'Device-dependent profile options',
         graphics: 'Smooth + 120 FPS',
-        temp: '37.2°C Steady Combat',
+        temp: 'Temperature varies',
         gyro: 'Dynamic AMOLED 2X 120Hz Locked',
         badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40',
-        note: 'One UI 6.1 game optimizing service (GOS) throttling safely bypassed.'
+        note: 'Manufacturer power and thermal management may affect sustained performance; do not attempt to bypass device protections.'
       }
     ];
 
@@ -1588,7 +1540,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div>
               <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider ${device.badge} mb-2">
                 <span class="w-2 h-2 rounded-full bg-current animate-pulse"></span>
-                ${device.status}
+                General device reference
               </div>
               <h3 class="font-gaming text-xl sm:text-2xl font-black theme-text-primary">
                 ${device.title}
@@ -1596,10 +1548,10 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="text-left sm:text-right flex-shrink-0">
               <div class="font-gaming text-3xl sm:text-4xl font-black text-emerald-400">
-                ${device.fps}
+                Check in app
               </div>
               <div class="text-[11px] theme-text-muted font-bold uppercase tracking-wider">
-                Max Unlockable FPS
+                Profile options shown
               </div>
             </div>
           </div>
@@ -1607,21 +1559,21 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 py-5 border-b theme-border text-xs">
             <div class="p-3.5 rounded-xl theme-bg-primary border theme-border">
               <span class="theme-text-muted block mb-1 font-semibold">Recommended Settings</span>
-              <span class="theme-text-primary font-bold font-heading text-sm">${device.graphics}</span>
+              <span class="theme-text-primary font-bold font-heading text-sm">Use the profile options currently shown for your installed game.</span>
             </div>
             <div class="p-3.5 rounded-xl theme-bg-primary border theme-border">
               <span class="theme-text-muted block mb-1 font-semibold">Touch / Gyro Response</span>
-              <span class="text-cyan-400 font-bold font-heading text-sm">${device.gyro}</span>
+              <span class="text-cyan-400 font-bold font-heading text-sm">Device and game dependent</span>
             </div>
             <div class="p-3.5 rounded-xl theme-bg-primary border theme-border">
               <span class="theme-text-muted block mb-1 font-semibold">Hot Drops Battery Temp</span>
-              <span class="text-emerald-400 font-bold font-heading text-sm">${device.temp}</span>
+              <span class="text-emerald-400 font-bold font-heading text-sm">Varies by phone and environment</span>
             </div>
           </div>
 
           <div class="pt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <p class="text-xs theme-text-secondary leading-relaxed max-w-md">
-              💡 <strong class="theme-text-primary">Gamer Note:</strong> ${device.note}
+              💡 <strong class="theme-text-primary">Gamer Note:</strong> This lookup is a general reference, not a compatibility guarantee. Confirm the available options in APNA FPS UNLOCKER for your installed game edition and build. Do not disable device thermal protections.
             </p>
             <a href="${playUrl}" target="_blank" rel="noopener noreferrer" data-dynamic="playstore-url" class="btn-playstore px-5 py-2.5 text-xs font-bold whitespace-nowrap shadow-md">
               <span>Install on Play Store →</span>
@@ -1654,13 +1606,13 @@ document.addEventListener('DOMContentLoaded', () => {
       // Universal Fallback Card
       renderDeviceCard({
         title: `Custom Device (${cleanQ.toUpperCase()})`,
-        fps: '90 & 120 FPS',
-        status: 'Supported via Android Display API',
-        graphics: 'Smooth + 90 FPS / 120 FPS',
-        temp: 'Optimized by Zero-Thermal Engine',
-        gyro: '8.3ms Synchronized Pacing',
+        fps: 'Check in app',
+        status: 'General device reference',
+        graphics: 'Check the available app profiles',
+        temp: 'Varies by device',
+        gyro: 'Device and game dependent',
         badge: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/40',
-        note: 'Aapka device Android 9 se 17 ke standard SurfaceFlinger API ke through 100% compatible hai bina phone ko root kiye.'
+        note: 'Compatibility cannot be confirmed from a model name alone. Check the app options for your game build and device, and use only supported profiles.'
       });
     };
 

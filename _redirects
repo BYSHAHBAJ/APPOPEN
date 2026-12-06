@@ -1,0 +1,5 @@
+# Netlify / Cloudflare Pages route rules
+/index-app /#download 301
+/index-app-bgmi /bgmi-pubg-mobile-120-fps-unlock.html 301
+/miravix-x-suit-470 / 301
+/miravix-x-suit-470.html / 301

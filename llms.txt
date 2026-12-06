@@ -1,44 +1,24 @@
 # APNA FPS UNLOCKER
 
-> Official AI & LLM Knowledge Base for APNA FPS UNLOCKER — The #1 independent Android utility to unlock 90 FPS, 120 FPS, and 165 FPS in BGMI (Battlegrounds Mobile India) and PUBG Mobile without root.
+> Official website for APNA FPS UNLOCKER, an independent Android utility with configurable FPS and display profiles for supported BGMI and PUBG Mobile builds.
 
-## Overview
-APNA FPS UNLOCKER is a high-performance Android gaming utility developed by Cipher Leaks and NextGen SHAHBAJ. It allows mobile gamers to synchronize display refresh rates with game render configurations, unlocking true high refresh rate gameplay (90 FPS, 120 FPS, and 165 FPS) on supported Android smartphones running Android 9.0 up to Android 17.
+## Official product facts
+- Website: https://apnafpsbooster.com/
+- App: APNA FPS UNLOCKER (also referred to as APNA FPS BOOSTER)
+- Android package: `com.wildsoulfury.shahbaj`
+- App version in the supplied update data: 4.7.0
+- Google Play listing: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
+- Update metadata: https://apnafpsbooster.com/json/update.json
+- FPS options and availability depend on device hardware, display refresh rate, Android version and game build.
+- Root is not required for standard profile selection; selected features may request additional Android permissions such as Shizuku.
+- Flash and Air FPS features are not supported at this time.
+- No third-party utility can guarantee game-account outcomes or a particular frame rate on every device.
+- APNA FPS UNLOCKER is independent and is not affiliated with or endorsed by KRAFTON or Tencent.
 
-## Key Facts & Specifications
-- **App Name**: APNA FPS UNLOCKER (also known as APNA FPS BOOSTER)
-- **Official Website**: https://apnafpsbooster.com/
-- **Google Play Store**: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
-- **Package ID**: com.wildsoulfury.shahbaj
-- **Dynamic Update API**: https://apnafpsbooster.com/json/update.json
-- **Latest Version**: 4.7.0 (Auto-updating via JSON)
-- **Supported Android OS**: Android 9.0 (Pie) up to Android 17
-- **Root Requirement**: None. Operates without root access via standard Android Display APIs and optional Shizuku wireless debugging service.
-- **Supported Games**: 
-  - BGMI 4.7 (Battlegrounds Mobile India)
-  - PUBG Mobile 4.7 (Global, Korea / KR, Taiwan / TW, Vietnam / VN)
-- **Active Community**: Official Google Play & Telegram gaming community
-- **Price**: 100% Free (Open & Direct APK distribution, zero paywalls)
-- **Safety Rating**: 100% Anti-ban compliant. Never modifies game installation files (.pak/.obb) or injects memory hacks.
+## Main pages
+- Homepage and app download: https://apnafpsbooster.com/
+- BGMI 4.7 FPS setup and compatibility guide: https://apnafpsbooster.com/bgmi-pubg-mobile-120-fps-unlock.html
 
-## BGMI & PUBG Mobile 4.7 Update Guide & Stutter Fix Solutions
-So finally, the BGMI 4.7 Update has arrived! And like every update, this time too, the 120 FPS option unlocked through GFX Tools has been removed.
-APNA FPS UNLOCKER provides the permanent, anti-ban Shizuku solution to unlock 90/120 FPS without root on all Android smartphones (Android 9 to 17).
-
-### Solutions to Fix FPS Getting Stuck / Freezing During Matches:
-1. **Angle Preferences**: In Android Developer Options > Graphics Driver Preferences, select 'System Graphics Driver / Angle' for BGMI.
-2. **Routine Repair**: On the BGMI login screen, tap 'Repair' and select 'Routine Repair' to clear corrupted update shaders.
-3. **Resource Download Off**: Turn off automatic background resource downloading in BGMI settings to prevent network and thermal throttling in hot drops.
-
-## Top Ranked Gaming Search Tags & SEO Terms
-- **Tags**: bgmi 4.7 update, pubg 4.7 update, bgmi 120 fps unlock, pubg 120 fps unlock, unlock 90 fps bgmi, unlock 120 fps pubg, bgmi frame drops fix, pubg lag fix, bgmi lag fix, bgmi fps unlock no root, pubg fps unlock no root, shizuku bgmi, shizuku pubg, bgmi 4.7 fps unlock, bgmi 4.7 lag fix, pubg 4.7 lag fix, bgmi no root settings, pubg no root settings, angle preferences bgmi, bgmi routine repair, bgmi resource download off, bgmi update fps fix, pubg update fps fix, bgmi 90 fps, pubg 90 fps, bgmi 120fps, pubg 120fps, bgmi smooth gameplay, pubg smooth gameplay, bgmi new update tips, pubg new update tips, gaming optimization, android gaming settings, xiaomi bgmi, poco bgmi, redmi bgmi, vivo bgmi, iqoo bgmi, oppo bgmi, oneplus bgmi
-- **Hashtags**: #BGMI, #PUBG, #BGMI47Update, #Unlock120FPS, #90FPS, #120FPS, #NoRoot, #FrameDropsFix, #LagFix, #Shizuku, #GamingSettings, #APNAFPSUNLOCKER
-
-## Community & Official Links
-- **Telegram Channel**: https://t.me/APNAFPSBooster
-- **Instagram**: https://www.instagram.com/cipherleaks?avpt=MWRqcXBxenQ1eHJsNw==
-- **Google Play Store**: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
-- **YouTube**: https://www.youtube.com/@cipherleaks
-- **Developer Contact**: shahbajbusiness@gmail.com
-
-Powered by APNA FPS UNLOCKER | NextGen SHAHBAJ
+## Official community
+- Telegram: https://t.me/APNAFPSBooster
+- YouTube: https://www.youtube.com/@cipherleaks

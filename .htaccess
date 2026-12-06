@@ -1,3 +1,13 @@
+# 0. SEO route preservation (legacy URLs with existing Search Console impressions)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Retire the old non-FPS page and send any legacy URL to the FPS-focused homepage.
+  RewriteRule ^miravix-x-suit-470(?:\.html)?/?$ / [R=301,L]
+  # Retire legacy app landing paths with permanent redirects to their closest live destination.
+  RewriteRule ^index-app/?$ /#download [R=301,L,NE]
+  RewriteRule ^index-app-bgmi/?$ /bgmi-pubg-mobile-120-fps-unlock.html [R=301,L]
+</IfModule>
+
 # ==========================================================================
 # APNA FPS UNLOCKER - High-Performance Bandwidth Saver & Server Cache Directives
 # Compatible with Apache, LiteSpeed, Hostinger, cPanel, and Cloudflare

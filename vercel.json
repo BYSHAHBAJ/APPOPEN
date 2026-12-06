@@ -53,5 +53,28 @@
         }
       ]
     }
-  ]
+  ],
+  "redirects": [
+    {
+      "source": "/index-app",
+      "destination": "/#download",
+      "permanent": true
+    },
+    {
+      "source": "/index-app-bgmi",
+      "destination": "/bgmi-pubg-mobile-120-fps-unlock.html",
+      "permanent": true
+    },
+    {
+      "source": "/miravix-x-suit-470",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/miravix-x-suit-470.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": []
 }
