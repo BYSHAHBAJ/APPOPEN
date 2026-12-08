@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for PixelLite – Image Compressor (com.pixelite.imagecompressor). Learn how PixelLite processes images locally on your device, handles permissions, and uses Unity Ads." />
+  <title>Privacy Policy — PixelLite – Image Compressor</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-alt: #edf2fa;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-soft: #dbeafe;
+      --primary-ink: #0d2b6b;
+      --accent: #7c5cff;
+      --success-bg: #d1fae5;
+      --success-ink: #064e3b;
+      --warn-bg: #fef3c7;
+      --warn-ink: #78350f;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --radius: 18px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a1124;
+        --surface: #0f172a;
+        --surface-alt: #142038;
+        --text: #f1f5f9;
+        --text-muted: #a3b3cc;
+        --border: #233252;
+        --primary: #60a5fa;
+        --primary-soft: #1b3a75;
+        --primary-ink: #dbeafe;
+        --accent: #9b84ff;
+        --success-bg: #064e3b;
+        --success-ink: #d1fae5;
+        --warn-bg: #532b06;
+        --warn-ink: #fef3c7;
+        --shadow: 0 12px 34px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 5px;
+      background: linear-gradient(90deg, #38bdf8, #3b82f6, #7c5cff);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      width: 60px;
+      height: 60px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .pill.primary {
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+      border-color: transparent;
+    }
+
+    .pill.success {
+      background: var(--success-bg);
+      color: var(--success-ink);
+      border-color: transparent;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-card h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: var(--primary);
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 22px;
+    }
+
+    .toc h2 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .card h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card strong {
+      color: var(--text);
+    }
+
+    .callout {
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.93rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+    }
+
+    .callout.success {
+      background: var(--success-bg);
+      color: var(--success-ink);
+      border-color: transparent;
+    }
+
+    .callout.warn {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-color: transparent;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--text);
+      font-weight: 700;
+      background: var(--surface-alt);
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 600px) {
+      .hero, .card, .toc {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrapper">
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="brand-row">
+        <img
+          class="brand-logo"
+          src="data:image/png;base64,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"
+          alt="PixelLite – Image Compressor Logo"
+        />
+        <div>
+          <h1>Privacy Policy</h1>
+          <p class="subtitle"><strong>PixelLite – Image Compressor</strong> (<code>com.pixelite.imagecompressor</code>)</p>
+        </div>
+      </div>
+
+      <div class="meta-pills">
+        <span class="pill primary">Effective Date: December 8, 2026</span>
+        <span class="pill">App Version: 1.0.0</span>
+        <span class="pill success">100% On-Device Image Processing</span>
+      </div>
+    </header>
+
+    <!-- Quick Summary Cards -->
+    <section class="highlights" aria-label="Privacy Summary">
+      <div class="highlight-card">
+        <h3>Local-Only Image Processing</h3>
+        <p>Your photos, folders, and compressed files never leave your device. Zero cloud uploads.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>No Account Required</h3>
+        <p>PixelLite does not require sign-up, login, phone numbers, or personal profiles.</p>
+      </div>
+      <div class="highlight-card">
+        <h3>Advertising Disclosure</h3>
+        <p>Free features are supported by Unity Ads, which may collect device/ad telemetry.</p>
+      </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Quick Navigation</h2>
+      <ul class="toc-grid">
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#image-processing">2. On-Device Image &amp; File Processing</a></li>
+        <li><a href="#local-storage">3. Local App Data &amp; Storage</a></li>
+        <li><a href="#advertising">4. Third-Party Advertising (Unity Ads)</a></li>
+        <li><a href="#permissions">5. Android Permissions We Use</a></li>
+        <li><a href="#data-sharing">6. Data Sharing &amp; Transfers</a></li>
+        <li><a href="#retention">7. Data Retention &amp; Your Controls</a></li>
+        <li><a href="#children">8. Children's Privacy</a></li>
+        <li><a href="#changes">9. Changes to This Policy</a></li>
+        <li><a href="#contact">10. Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- 1. Overview -->
+    <section id="overview" class="card">
+      <h2><span class="section-num">1</span> Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>PixelLite – Image Compressor</strong> (package ID:
+        <code>com.pixelite.imagecompressor</code>, referred to as "PixelLite", "the App", "we", "our", or "us")
+        handles information when you use our Android mobile application.
+      </p>
+      <p>
+        PixelLite is designed with a <strong>local-first privacy architecture</strong>. All photo compression,
+        resizing, format conversion, EXIF metadata removal, and ZIP archive creation happen strictly on your
+        own Android device. We do not operate user accounts or backend servers to collect or store your images.
+      </p>
+    </section>
+
+    <!-- 2. On-Device Image & File Processing -->
+    <section id="image-processing" class="card">
+      <h2><span class="section-num">2</span> On-Device Image &amp; File Processing</h2>
+      <p>When you select images, folders, or share photos into PixelLite:</p>
+      <ul>
+        <li>
+          <strong>Strictly Local Processing:</strong> All decoding, quality optimization, resizing, format conversion
+          (JPEG, WebP, PNG, and supported HEIC/AVIF/GIF inputs), and ZIP export run offline in your device's memory
+          and local storage. Your images are <strong>never uploaded</strong> to our servers or any third-party cloud.
+        </li>
+        <li>
+          <strong>Originals Preserved:</strong> PixelLite never modifies, overwrites, or deletes your original source
+          photos. Compressed outputs are written as new files to <code>Pictures/PixelLite</code> or a folder you
+          explicitly choose via Android's Storage Access Framework (SAF).
+        </li>
+        <li>
+          <strong>EXIF &amp; Location Metadata Privacy:</strong> PixelLite provides built-in Metadata Privacy controls
+          that allow you to strip sensitive EXIF metadata (such as GPS coordinates, camera details, or all EXIF tags)
+          from output files before saving or sharing.
+        </li>
+        <li>
+          <strong>Temporary Files:</strong> Temporary working files created during compression, preview comparison,
+          or sharing (via Android <code>FileProvider</code>) are stored in the App's private cache directory and
+          cleaned up automatically when cancelled or cleared.
+        </li>
+      </ul>
+      <div class="callout success">
+        <strong>Zero Image Collection:</strong> Neither the PixelLite developer nor any advertising partner ever
+        receives access to the photos, documents, or filenames you compress.
+      </div>
+    </section>
+
+    <!-- 3. Local App Data & Storage -->
+    <section id="local-storage" class="card">
+      <h2><span class="section-num">3</span> Local App Data &amp; Storage</h2>
+      <p>PixelLite stores limited operational data locally on your device so your preferences and history work smoothly:</p>
+      <ul>
+        <li>
+          <strong>App Preferences (DataStore):</strong> Theme selection (System/Light/Dark), default compression mode,
+          default output format, target size, metadata privacy choice, and optional user-selected output folder URI
+          are stored locally in Android DataStore (<code>pixellite_settings</code>).
+        </li>
+        <li>
+          <strong>Compression History &amp; Custom Presets:</strong> Lightweight metadata records (file display name,
+          original and compressed byte sizes, dimensions, timestamp, output format, and saved file URI) as well as
+          custom presets you create are stored locally in app-private storage (<code>pixellite_history.json</code>).
+        </li>
+        <li>
+          <strong>Android Device Backup:</strong> Because standard Android Backup (<code>allowBackup</code>) is enabled,
+          Android may back up your local app preferences and metadata to your personal Google account backup if device
+          backup is enabled in your Android system settings.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. Third-Party Advertising -->
+    <section id="advertising" class="card">
+      <h2><span class="section-num">4</span> Third-Party Advertising (Unity Ads)</h2>
+      <p>
+        To keep PixelLite free to use, the App displays banner and interstitial advertisements powered by
+        <strong>Unity Ads</strong> (Unity Technologies).
+      </p>
+      <p>
+        While PixelLite itself does not collect or transmit your personal data, the Unity Ads SDK may automatically
+        collect and process certain technical and advertising data to serve ads, prevent fraud, measure ad performance,
+        and comply with legal requirements:
+      </p>
+      <ul>
+        <li><strong>Device &amp; App Identifiers:</strong> Google Advertising ID (<code>AD_ID</code>), app set ID, or Privacy Sandbox attribution signals.</li>
+        <li><strong>Network &amp; Approximate Location:</strong> IP address (used to infer country/region and prevent invalid traffic) and network connection type.</li>
+        <li><strong>Device Specifications:</strong> Device model, manufacturer, OS version, screen dimensions, language/locale, and system settings.</li>
+        <li><strong>Ad Interaction &amp; Diagnostics:</strong> Ad impressions, clicks, completion status, and SDK diagnostic/crash telemetry.</li>
+      </ul>
+      <p>
+        You can review Unity's privacy practices at:
+        <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/legal/privacy-policy</a>
+      </p>
+      <h3>Managing Ad Personalization</h3>
+      <p>
+        You can opt out of personalized advertising or reset/delete your Advertising ID at any time through your Android
+        device settings (typically under <strong>Settings &rarr; Google &rarr; Ads</strong> or
+        <strong>Settings &rarr; Privacy &rarr; Ads</strong>).
+      </p>
+    </section>
+
+    <!-- 5. Permissions -->
+    <section id="permissions" class="card">
+      <h2><span class="section-num">5</span> Android Permissions We Use</h2>
+      <p>PixelLite requests only the minimum permissions necessary for core functionality and ad delivery:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / System Access</th>
+              <th>Purpose in PixelLite</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Photo Picker / Storage Access Framework (SAF)</strong></td>
+              <td>Lets you pick specific photos, bulk folders, or custom output destinations without broad file-system access.</td>
+            </tr>
+            <tr>
+              <td><code>WRITE_EXTERNAL_STORAGE</code><br><small>(Android 8.0–9.0 only)</small></td>
+              <td>Used only on legacy Android 8.0–9.0 devices to save compressed images directly to <code>Pictures/PixelLite</code>. Not requested on Android 10+.</td>
+            </tr>
+            <tr>
+              <td><code>FOREGROUND_SERVICE</code> &amp;<br><code>FOREGROUND_SERVICE_DATA_SYNC</code></td>
+              <td>Keeps large batch/bulk image compression running reliably without interruption if you switch apps or lock your screen.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Displays local progress and completion notifications during background bulk compression jobs.</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code> &amp;<br><code>ACCESS_NETWORK_STATE</code></td>
+              <td>Used exclusively by the Unity Ads SDK to load and display advertisements. Never used to upload your images.</td>
+            </tr>
+            <tr>
+              <td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_TOPICS</code> &amp;<br><code>ACCESS_ADSERVICES_ATTRIBUTION</code></td>
+              <td>Used by Unity Ads and Android Privacy Sandbox APIs for ad delivery, measurement, and fraud prevention.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 6. Data Sharing -->
+    <section id="data-sharing" class="card">
+      <h2><span class="section-num">6</span> Data Sharing &amp; Transfers</h2>
+      <ul>
+        <li><strong>No Sale of Personal Information:</strong> We do not sell, rent, or trade your personal data or images to any third party.</li>
+        <li><strong>User-Initiated Sharing:</strong> When you tap "Share" or "Save As" inside PixelLite, the compressed image is handed off only to the app or destination you explicitly select via Android's share sheet or file picker.</li>
+        <li><strong>Service Providers:</strong> Only the integrated advertising provider (Unity Ads) processes device/ad-related signals over encrypted HTTPS connections as described in Section 4.</li>
+      </ul>
+    </section>
+
+    <!-- 7. Retention & Controls -->
+    <section id="retention" class="card">
+      <h2><span class="section-num">7</span> Data Retention &amp; Your Controls</h2>
+      <p>Because PixelLite does not store your data on external servers, you remain in full control:</p>
+      <ul>
+        <li><strong>Clear History In-App:</strong> Open <strong>Settings &rarr; Clear History</strong> to immediately remove all stored compression history records (your saved gallery files remain untouched).</li>
+        <li><strong>Delete Presets &amp; App Data:</strong> Delete individual custom presets in Settings, or clear all app data / uninstall PixelLite from Android System Settings to erase all local preferences, history, and cache files.</li>
+        <li><strong>Ad Controls:</strong> Manage or reset your Advertising ID in Android Settings at any time.</li>
+      </ul>
+    </section>
+
+    <!-- 8. Children's Privacy -->
+    <section id="children" class="card">
+      <h2><span class="section-num">8</span> Children's Privacy</h2>
+      <p>
+        PixelLite is a general utility application and is not directed to children under the age of 13 (or the
+        equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children.
+        If you believe a child has provided personal information through third-party ad services, please contact us
+        so we can assist promptly.
+      </p>
+    </section>
+
+    <!-- 9. Changes -->
+    <section id="changes" class="card">
+      <h2><span class="section-num">9</span> Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, new features, or legal and
+        Google Play policy requirements. Any changes will be posted on this page with an updated "Effective Date"
+        at the top. Continued use of PixelLite after updates indicates your acknowledgment of the revised policy.
+      </p>
+    </section>
+
+    <!-- 10. Contact -->
+    <section id="contact" class="card">
+      <h2><span class="section-num">10</span> Contact Us</h2>
+      <p>
+        If you have any questions, privacy requests, or concerns about this Privacy Policy or PixelLite, please contact us:
+      </p>
+      <ul>
+        <li><strong>App Name:</strong> PixelLite – Image Compressor</li>
+        <li><strong>Package ID:</strong> <code>com.pixelite.imagecompressor</code></li>
+        <li><strong>Developer / Support Email:</strong> <a href="mailto:shahbajbusiness@gmail.com">shahbajbusiness@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 PixelLite – Image Compressor. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
