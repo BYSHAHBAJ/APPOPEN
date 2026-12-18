@@ -1,23 +1,83 @@
-# APNA FPS UNLOCKER — Site and Product Reference
+# APNA FPS UNLOCKER
 
-## Product overview
-APNA FPS UNLOCKER (also referred to as APNA FPS BOOSTER) is an independent Android utility associated with the domain apnafpsbooster.com. The supplied update metadata identifies app version 4.7.0 and package `com.wildsoulfury.shahbaj`.
+> Official AI & LLM Knowledge Base for APNA FPS UNLOCKER — The #1 independent Android utility to unlock 90 FPS, 120 FPS, and 165 FPS in BGMI (Battlegrounds Mobile India) and PUBG Mobile without root.
 
-## Download and update sources
-- Google Play: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
-- Official website download section: https://apnafpsbooster.com/#download
-- Update metadata: https://apnafpsbooster.com/json/update.json
+## Overview
+APNA FPS UNLOCKER is a high-performance Android gaming utility developed by Cipher Leaks and NextGen SHAHBAJ. It allows mobile gamers to synchronize display refresh rates with game render configurations, unlocking true high refresh rate gameplay (90 FPS, 120 FPS, and 165 FPS) on supported Android smartphones running Android 9.0 up to Android 17.
 
-## Compatibility language
-The app offers configurable FPS and display profiles. The available values are not guaranteed to be supported by every phone or game build. Actual output depends on game settings, chipset, memory, Android version, thermal conditions and the phone's screen refresh rate. A 60Hz panel cannot show 120 distinct refreshes per second. Root is not required for standard profile selection; some features may request additional permission such as Shizuku. Flash and Air FPS features are not supported at this time. No third-party utility can guarantee account outcomes or a fixed frame rate.
+## Key Facts & Specifications
+- **App Name**: APNA FPS UNLOCKER (also known as APNA FPS BOOSTER)
+- **Official Website**: https://apnafpsbooster.com/
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
+- **Package ID**: com.wildsoulfury.shahbaj
+- **Dynamic Update API**: https://apnafpsbooster.com/json/update.json
+- **Latest Version**: 4.7.0 (Auto-updating via JSON)
+- **Supported Android OS**: Android 9.0 (Pie) up to Android 17
+- **Root Requirement**: None. Operates without root access via standard Android Display APIs and optional Shizuku wireless debugging service.
+- **Supported Games**: 
+  - BGMI 4.7 (Battlegrounds Mobile India)
+  - PUBG Mobile 4.7 (Global, Korea / KR, Taiwan / TW, Vietnam / VN)
+- **Active Community**: Official Google Play & Telegram gaming community
+- **Price**: 100% Free (Open & Direct APK distribution, zero paywalls)
+- **Safety Rating**: 100% Anti-ban compliant. Never modifies game installation files (.pak/.obb) or injects memory hacks.
 
-## Main content URLs
-- https://apnafpsbooster.com/ — app overview and download options
-- https://apnafpsbooster.com/bgmi-pubg-mobile-120-fps-unlock.html — BGMI/PUBG 4.7 FPS profile setup, compatibility, display limits, permissions and troubleshooting
+## BGMI & PUBG Mobile 4.7 Update Guide & Stutter Fix Solutions
+So finally, the BGMI 4.7 Update has arrived! And like every update, this time too, the 120 FPS option unlocked through GFX Tools has been removed.
+APNA FPS UNLOCKER provides the permanent, anti-ban Shizuku solution to unlock 90/120 FPS without root on all Android smartphones (Android 9 to 17).
 
-## Publisher / independence
-APNA FPS UNLOCKER is an independent utility and website. It is not affiliated with or endorsed by KRAFTON or Tencent. Consult the relevant game's current in-game notices and terms for official availability and restrictions.
+### Solutions to Fix FPS Getting Stuck / Freezing During Matches:
+1. **Angle Preferences**: In Android Developer Options > Graphics Driver Preferences, select 'System Graphics Driver / Angle' for BGMI.
+2. **Routine Repair**: On the BGMI login screen, tap 'Repair' and select 'Routine Repair' to clear corrupted update shaders.
+3. **Resource Download Off**: Turn off automatic background resource downloading in BGMI settings to prevent network and thermal throttling in hot drops.
 
-## Official community
-- https://t.me/APNAFPSBooster
-- https://www.youtube.com/@cipherleaks
+## Top Ranked Gaming Search Tags & SEO Terms
+- **Tags**: bgmi 4.7 update, pubg 4.7 update, bgmi 120 fps unlock, pubg 120 fps unlock, unlock 90 fps bgmi, unlock 120 fps pubg, bgmi frame drops fix, pubg lag fix, bgmi lag fix, bgmi fps unlock no root, pubg fps unlock no root, shizuku bgmi, shizuku pubg, bgmi 4.7 fps unlock, bgmi 4.7 lag fix, pubg 4.7 lag fix, bgmi no root settings, pubg no root settings, angle preferences bgmi, bgmi routine repair, bgmi resource download off, bgmi update fps fix, pubg update fps fix, bgmi 90 fps, pubg 90 fps, bgmi 120fps, pubg 120fps, bgmi smooth gameplay, pubg smooth gameplay, bgmi new update tips, pubg new update tips, gaming optimization, android gaming settings, xiaomi bgmi, poco bgmi, redmi bgmi, vivo bgmi, iqoo bgmi, oppo bgmi, oneplus bgmi
+- **Hashtags**: #BGMI, #PUBG, #BGMI47Update, #Unlock120FPS, #90FPS, #120FPS, #NoRoot, #FrameDropsFix, #LagFix, #Shizuku, #GamingSettings, #APNAFPSUNLOCKER
+
+## Community & Official Links
+- **Telegram Channel**: https://t.me/APNAFPSBooster
+- **Instagram**: https://www.instagram.com/cipherleaks?avpt=MWRqcXBxenQ1eHJsNw==
+- **Google Play Store**: https://play.google.com/store/apps/details?id=com.wildsoulfury.shahbaj
+- **YouTube**: https://www.youtube.com/@cipherleaks
+- **Developer Contact**: shahbajbusiness@gmail.com
+
+Powered by APNA FPS UNLOCKER | NextGen SHAHBAJ
+
+## CIPHER LEAKS / SHAHBAJ.COM — OFFICIAL CONTENT NETWORK
+APNA FPS UNLOCKER is part of the CIPHER LEAKS / NextGen SHAHBAJ content ecosystem. The official CIPHER LEAKS website is https://www.shahbaj.com/. APNA FPS UNLOCKER links to the original Shahbaj.com pages; it does not mirror or claim ownership of the content hosted there.
+
+### Main Shahbaj.com Pages
+- Home: https://www.shahbaj.com/
+- Leaks & Updates archive: https://www.shahbaj.com/posts/
+- Videos archive: https://www.shahbaj.com/videos/
+- Shorts: https://www.shahbaj.com/shorts/
+- Android Apps: https://www.shahbaj.com/apps/
+- Search: https://www.shahbaj.com/search/
+- Full link directory on APNA FPS UNLOCKER: https://apnafpsbooster.com/cipher-leaks/
+
+### Shahbaj.com Content Coverage (from the supplied source snapshot)
+- 18 individual BGMI / PUBG MOBILE post pages, including event previews, outfit and cosmetic previews, Gilt Spin coverage, upgradeable weapon posts, update collaborations and returning-set coverage.
+- 7 video entries, including game-update videos, FPS comparisons, lag-fix tutorials, Shizuku help and event trailers.
+- 5 Shorts entries covering short-form event/update clips and APNA FPS UNLOCKER.
+- 2 Android app detail pages: APNA FPS UNLOCKER and Voice Silence Remover - AI.
+- 6 policy/support pages: Terms, Privacy, Cookies & Advertising, Copyright, Disclaimer and Contact.
+
+### Selected Original Content Links
+- Cryoveil Witch set preview: https://www.shahbaj.com/posts/pubg-mobile-bgmi-cryoveil-witch-ultimate-set-preview/
+- Cryoveil Witch Groza upgrade preview: https://www.shahbaj.com/posts/pubg-mobile-bgmi-cryoveil-witch-groza-level-1-to-8/
+- PUBG 4.8 returning Ultimate Spins: https://www.shahbaj.com/posts/pubg-mobile-bgmi-4-8-returning-ultimate-spins/
+- PUBG x Jujutsu Kaisen 4.8 update: https://www.shahbaj.com/posts/pubg-mobile-jjk-jujutsu-kaisen-4-8-update/
+- Cryoveil Witch official trailer: https://www.shahbaj.com/videos/nfPLzJfHxUY/
+- BGMI vs BGMI AIR FPS test: https://www.shahbaj.com/videos/GzSOaS4CtDE/
+- BGMI 4.7 lag-fix guide: https://www.shahbaj.com/videos/6-SUkhBR_P8/
+- APNA FPS UNLOCKER app details on Shahbaj.com: https://www.shahbaj.com/apps/apna-fps-unlocker/
+- Voice Silence Remover - AI app details: https://www.shahbaj.com/apps/voice-silence-remover-ai/
+
+### Shahbaj.com Policies and Contact
+- Terms: https://www.shahbaj.com/terms/
+- Privacy: https://www.shahbaj.com/privacy/
+- Cookies & Advertising: https://www.shahbaj.com/cookies/
+- Copyright / DMCA: https://www.shahbaj.com/copyright/
+- Disclaimer: https://www.shahbaj.com/disclaimer/
+- Contact: https://www.shahbaj.com/contact/
+- Business email shown in the supplied website source: shahbajbusiness@gmail.com

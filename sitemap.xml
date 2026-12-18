@@ -1,2 +1,30 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://apnafpsbooster.com/</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://apnafpsbooster.com/bgmi-pubg-mobile-120-fps-unlock.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://apnafpsbooster.com/about.html</loc></url><url><loc>https://apnafpsbooster.com/disclaimer.html</loc></url><url><loc>https://apnafpsbooster.com/privacy-policy.html</loc></url><url><loc>https://apnafpsbooster.com/contact.html</loc></url><url><loc>https://apnafpsbooster.com/llms.txt</loc></url><url><loc>https://apnafpsbooster.com/llms-full.txt</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:ns1="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://apnafpsbooster.com/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <ns1:image>
+      <ns1:loc>https://apnafpsbooster.com/og-preview.jpg</ns1:loc>
+      <ns1:title>APNA FPS UNLOCKER 120 FPS BGMI Preview</ns1:title>
+      <ns1:caption>BGMI 4.7 Update 120 FPS Gameplay and Graphics Unlocker Preview</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://apnafpsbooster.com/performance-165fps.webp</ns1:loc>
+      <ns1:title>Performance HUD Real-time FPS</ns1:title>
+    </ns1:image>
+  </url>
+  <url>
+    <loc>https://apnafpsbooster.com/llms.txt</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://apnafpsbooster.com/llms-full.txt</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+<url><loc>https://apnafpsbooster.com/cipher-leaks/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url></urlset>

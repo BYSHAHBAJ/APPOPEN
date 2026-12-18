@@ -886,3 +886,69 @@ html, body {
 .guide-step-card:hover::before {
   opacity: 1;
 }
+
+
+/* ==========================================================================
+   CIPHER LEAKS NETWORK — SHAHBAJ.COM HOMEPAGE PROMOTION
+   Responsive cards inherit APNA FPS UNLOCKER dark/light theme variables.
+   ========================================================================== */
+.cipher-home-orb {
+  position: absolute;
+  width: 22rem;
+  height: 22rem;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.12;
+  pointer-events: none;
+}
+.cipher-home-orb-one { top: -9rem; left: -8rem; background: #00e5ff; }
+.cipher-home-orb-two { right: -8rem; bottom: -10rem; background: #00ff66; }
+.cipher-live-dot {
+  width: 8px; height: 8px; border-radius: 50%; display: inline-block;
+  background: #00e58b; box-shadow: 0 0 0 4px rgba(0,229,139,.13), 0 0 14px rgba(0,229,139,.65);
+}
+.cipher-primary-cta, .cipher-secondary-cta {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 44px; padding: 11px 18px; border-radius: 13px;
+  font-size: 12px; font-weight: 800; letter-spacing: .02em; text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.cipher-primary-cta { color: #06120c; background: linear-gradient(110deg,#00ff80,#00d5e8); box-shadow: 0 8px 24px rgba(0,220,150,.18); }
+.cipher-secondary-cta { color: var(--text-primary); background: var(--bg-card); border: 1px solid var(--border-color); }
+.cipher-primary-cta:hover, .cipher-secondary-cta:hover { transform: translateY(-2px); }
+.cipher-primary-cta:hover { box-shadow: 0 12px 30px rgba(0,220,150,.28); }
+.cipher-secondary-cta:hover { border-color: var(--accent-cyan); }
+.cipher-home-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; }
+.cipher-home-card {
+  display: flex; flex-direction: column; min-height: 218px; padding: 22px;
+  border: 1px solid var(--border-color); border-radius: 22px;
+  background: var(--bg-card); color: var(--text-primary); text-decoration: none;
+  box-shadow: 0 12px 28px rgba(0,0,0,.08);
+  transition: transform .24s ease, border-color .24s ease, background .24s ease, box-shadow .24s ease;
+}
+.cipher-home-card:hover { transform: translateY(-5px); border-color: var(--accent-cyan); background: var(--bg-card-hover); box-shadow: 0 16px 34px rgba(0,180,210,.12); }
+.cipher-home-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 14px; margin-bottom: 17px; font-size: 21px; background: linear-gradient(140deg,rgba(0,229,255,.13),rgba(0,255,102,.11)); border: 1px solid var(--border-color); }
+.cipher-home-card-title { font-family: 'Rajdhani',sans-serif; font-weight: 800; font-size: 20px; line-height: 1.2; }
+.cipher-home-card-copy { margin-top: 9px; color: var(--text-secondary); font-size: 12px; line-height: 1.7; flex: 1; }
+.cipher-home-card-link { margin-top: 18px; color: var(--accent-cyan); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+.cipher-home-feature-row { display: flex; align-items: center; justify-content: space-between; gap: 26px; padding: 24px 26px; border-radius: 22px; border: 1px solid var(--border-color); background: linear-gradient(115deg,rgba(0,229,255,.06),rgba(0,255,102,.045)); }
+.cipher-home-feature-copy { max-width: 530px; }
+.cipher-kicker { color: var(--accent-green); font-size: 10px; font-weight: 900; letter-spacing: .16em; }
+.cipher-home-feature-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; max-width: 470px; }
+.cipher-home-feature-links a { display: inline-flex; padding: 8px 11px; border: 1px solid var(--border-color); border-radius: 10px; color: var(--text-secondary); background: var(--bg-card); font-size: 11px; font-weight: 700; text-decoration: none; transition: color .2s ease,border-color .2s ease; }
+.cipher-home-feature-links a:hover, .cipher-footer-network a:hover { color: var(--accent-cyan); border-color: var(--accent-cyan); }
+.cipher-footer-network a { color: var(--text-secondary); text-decoration: none; transition: color .2s ease; }
+.cipher-footer-network > div:first-child > a { color: var(--accent-cyan); }
+@media (max-width: 900px) { .cipher-home-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 640px) {
+  .cipher-home-grid { grid-template-columns: 1fr; gap: 12px; }
+  .cipher-home-card { min-height: 0; padding: 18px; }
+  .cipher-home-icon { margin-bottom: 12px; }
+  .cipher-home-feature-row { align-items: flex-start; flex-direction: column; padding: 20px; }
+  .cipher-home-feature-links { justify-content: flex-start; }
+  .cipher-primary-cta, .cipher-secondary-cta { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cipher-home-card, .cipher-primary-cta, .cipher-secondary-cta { transition: none; }
+  .cipher-home-card:hover, .cipher-primary-cta:hover, .cipher-secondary-cta:hover { transform: none; }
+}
