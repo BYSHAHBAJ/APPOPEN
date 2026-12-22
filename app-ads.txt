@@ -157,3 +157,8 @@ openx.com, 559792583, RESELLER, 6a698e2ec38604c6
 pubmatic.com, 165750, RESELLER, 5d62403b186f2ace
 video.unrulymedia.com, 947824792, RESELLER
 monetrix.ai, 10761, RESELLER
+unity.com, 150936581, DIRECT, 96cabb5fbdde37a7
+google.com, pub-3990748024667386, RESELLER, f08c47fec0942fa0
+google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
+google.com, pub-5060663379040713, RESELLER, f08c47fec0942fa0
+google.com, pub-2923085774557613, RESELLER, f08c47fec0942fa0
