@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ads Showcase</title>
+
+  <!-- Adsterra Popunder -->
+  <script data-cfasync="false" src="https://accountut.com/1/cb1f9c2a8b2f6b7e93a4b83b696a8e19"></script>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #2f81f7;
+      --accent-hover: #4493f8;
+      --smartlink: #238636;
+      --smartlink-hover: #2ea043;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding: 20px 16px 80px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .card-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .button-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    button,
+    .smartlink-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      color: #ffffff;
+      background: var(--accent);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    button:hover {
+      background: var(--accent-hover);
+    }
+
+    button:active,
+    .smartlink-btn:active {
+      transform: scale(0.98);
+    }
+
+    .smartlink-btn {
+      background: var(--smartlink);
+    }
+
+    .smartlink-btn:hover {
+      background: var(--smartlink-hover);
+    }
+
+    .banner-scroll {
+      width: 100%;
+      overflow-x: auto;
+      display: flex;
+      justify-content: center;
+      padding: 4px 0;
+    }
+
+    .banner-inner {
+      min-width: 728px;
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .native-wrapper {
+      width: 100%;
+      min-height: 120px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Sponsored Links &amp; Ads</h1>
+      <p>Tap any button below to open the Monetag direct link, or use the Adsterra Smartlink button.</p>
+    </header>
+
+    <!-- Action Buttons (every button triggers Monetag link) -->
+    <section class="card">
+      <div class="card-label">Monetag Direct Link Buttons</div>
+      <div class="button-grid">
+        <button type="button">Continue</button>
+        <button type="button">Open Offer</button>
+        <button type="button">Get Access</button>
+        <button type="button">Explore More</button>
+      </div>
+    </section>
+
+    <!-- Adsterra 728x90 Banner -->
+    <section class="card">
+      <div class="card-label">Adsterra Banner (728 &times; 90)</div>
+      <div class="banner-scroll">
+        <div class="banner-inner">
+          <script>
+            atOptions = {
+              'key' : '3dc32601b0f70db92954561c469363a1',
+              'format' : 'iframe',
+              'height' : 90,
+              'width' : 728,
+              'params' : {}
+            };
+          </script>
+          <script data-cfasync="false" src="https://bellnewyork.org/22/3dc32601b0f70db92954561c469363a1"></script>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adsterra Native Banner (single valid container ID) -->
+    <section class="card">
+      <div class="card-label">Adsterra Native Banner</div>
+      <div class="native-wrapper">
+        <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/f593ea07f148d98472650ae2361efe61"></script>
+        <div id="container-f593ea07f148d98472650ae2361efe61"></div>
+      </div>
+    </section>
+
+    <!-- Adsterra Smartlink -->
+    <section class="card">
+      <div class="card-label">Adsterra Smartlink</div>
+      <a
+        class="smartlink-btn"
+        href="https://ardance.org/4/f47d6d6f596ef3781416f27f49540a45"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open Adsterra Smartlink
+      </a>
+    </section>
+  </main>
+
+  <!-- Global Monetag button click handler -->
+  <script>
+    (function () {
+      const MONETAG_URL = 'https://uplcm.com/4/12493231';
+
+      document.addEventListener('click', function (event) {
+        const button = event.target.closest('button');
+        if (!button) return;
+        window.open(MONETAG_URL, '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
+
+  <!-- Adsterra Social Bar -->
+  <script data-cfasync="false" src="https://bellnewyork.org/14/0644bfc73ddafb4ece58323374fd6780"></script>
+</body>
+</html>
